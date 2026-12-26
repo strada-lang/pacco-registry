@@ -53,3 +53,12 @@ depend on, and report a harmful package with an issue here.
 The check's summary has a line `REVIEW` for everything worth a look. Look at
 the repository: is it what it says, is the name fair, does the C code (if any)
 do what it should?
+
+## The index
+
+The website reads one file with the newest version of every package:
+[`index.json`](https://github.com/strada-lang/pacco-registry/blob/index/index.json),
+on the branch `index`. The workflow `.github/workflows/index.yml` writes it
+with `.github/scripts/index.py` after every change to `main` and once a day.
+It replaces the branch each time, so do not edit the file there: change
+`packages/`. `pacco` itself does not use the index.

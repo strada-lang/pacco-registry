@@ -1,0 +1,26 @@
+# After a successful check: merges a pull request that only adds a new version
+# of a listed package and comes from one of its owners. Everything else waits
+# for a person. Runs the scripts of the main branch, never those of the pull
+# request, and reads the pull request as data only.
+name: merge
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: merge
+jobs:
+  merge:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 .github/scripts/merge.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}

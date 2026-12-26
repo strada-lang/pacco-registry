@@ -1,0 +1,46 @@
+# Verifies the package files of a pull request. It compiles the package and
+# runs its tests, that is, code of whoever opened the pull request: so it has
+# no secrets and may only read.
+name: check
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Libraries
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy gcc make tcc libpcre2-dev libssl-dev zlib1g-dev libsqlite3-dev
+      - name: Which Strada
+        id: strada
+        run: echo "commit=$(git ls-remote https://github.com/strada-lang/strada-lang refs/heads/main | cut -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: ~/strada-lang
+          key: strada-${{ runner.os }}-${{ steps.strada.outputs.commit }}
+      - name: Build Strada
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          rm -rf ~/strada-lang
+          git clone -q --depth 1 https://github.com/strada-lang/strada-lang ~/strada-lang
+          cd ~/strada-lang
+          ./configure
+          make STRADAC_OPT=-O0
+          ./strada tools/pacco.strada -o tools/pacco
+      - name: Check the packages
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -o pipefail
+          ~/strada-lang/tools/pacco registry-check "$BASE" 2>&1 | tee result.txt || status=$?
+          { echo '```'; cat result.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit "${status:-0}"

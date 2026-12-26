@@ -1,0 +1,32 @@
+# Writes the list of packages that strada-lang.org shows, as index.json on
+# the branch "index".
+name: index
+on:
+  push:
+    branches: [main]
+  workflow_run:            # a merge by the merge workflow starts no push workflow
+    workflows: [merge]
+    types: [completed]
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: index
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          mkdir out
+          python3 .github/scripts/index.py out/index.json
+          cd out
+          git init -q -b index
+          git add index.json
+          git -c user.name=pacco -c user.email=pacco@users.noreply.github.com commit -qm "Index of ${GITHUB_SHA}"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" index
+        env:
+          GH_TOKEN: ${{ github.token }}

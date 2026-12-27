@@ -1,0 +1,11 @@
+name = "net-ssh"
+version = "1.0.0"
+description = "Run commands on other machines through the system's ssh: input, output, limits, shared connections, port forwarding"
+license = "GPL-2.0"
+keywords = ["ssh", "remote", "network", "tunnel", "admin"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/net-ssh"
+commit = "2c8fcd5209d60755ff99d10e83459f4d7a8c0baf"
+checksum = "sha256:70551e4f50db0d15af2221d2ad3f139a5a6fc4bfb6b430fa17998fdc37c7abb7"
+modules = ["Net::SSH", "Net::SSH::Forward"]
+c_code = false

@@ -1,0 +1,11 @@
+name = "elasticsearch"
+version = "1.0.0"
+description = "Client for Elasticsearch: documents, search, bulk writing, reading whole indexes with point in time or scroll"
+license = "GPL-2.0"
+keywords = ["elasticsearch", "search", "index"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/elasticsearch"
+commit = "90c6252c7c354378c237cd96fb3928bf95bfcd23"
+checksum = "sha256:1aee36b0c93c49c226d6a1259abe1d08a03cf392f50ad27c3c5dda67b63a555b"
+modules = ["Elasticsearch", "Elasticsearch::Bulk", "Elasticsearch::Cursor"]
+c_code = false

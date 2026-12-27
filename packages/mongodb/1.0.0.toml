@@ -1,0 +1,11 @@
+name = "mongodb"
+version = "1.0.0"
+description = "Client for MongoDB: documents, queries, updates, aggregation, indexes, SCRAM login, TLS; after Perl's MongoDB"
+license = "GPL-2.0"
+keywords = ["mongodb", "bson", "database", "nosql"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/mongodb"
+commit = "f403236832575b17c9bca43239a464fca7ffbc4e"
+checksum = "sha256:8d716c562089049e32b599bb9f8bdd9cad45b5bd3358e4bfc11beecf557a1975"
+modules = ["MongoDB", "MongoDB::BSON", "MongoDB::Binary", "MongoDB::Code", "MongoDB::Collection", "MongoDB::Cursor", "MongoDB::Database", "MongoDB::Decimal", "MongoDB::Indexes", "MongoDB::Int64", "MongoDB::MaxKey", "MongoDB::MinKey", "MongoDB::MongoClient", "MongoDB::OID", "MongoDB::Regex", "MongoDB::Result", "MongoDB::Scram", "MongoDB::Time", "MongoDB::Timestamp", "MongoDB::Types"]
+c_code = false

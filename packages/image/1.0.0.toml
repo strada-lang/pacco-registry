@@ -1,0 +1,11 @@
+name = "image"
+version = "1.0.0"
+description = "Resize, crop, rotate, convert and draw on JPEG, PNG and WebP pictures, with limits for uploads"
+license = "GPL-2.0"
+keywords = ["image", "jpeg", "png", "webp", "thumbnail", "resize", "gd", "exif", "upload"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/image"
+commit = "5b98a131d6ea38d6bb77503f45904f0c0b559cd6"
+checksum = "sha256:79ac3a479ed9ebffbf520ae0d5f0cbf2f89718098ab3dff1d94a20f142902259"
+modules = ["Image"]
+c_code = true

@@ -1,0 +1,11 @@
+name = "spreadsheet-parseexcel"
+version = "1.0.0"
+description = "Reads the old Excel files (.xls, Excel 5.0 to 2003): values, formats, dates, merged cells, links, after Perl's Spreadsheet::ParseExcel"
+license = "GPL-2.0"
+keywords = ["excel", "xls", "spreadsheet", "biff", "reader", "import", "office"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/spreadsheet-parseexcel"
+commit = "217f5291a0ee03bdabc719bb1cb4c0f4b91a91c8"
+checksum = "sha256:30e3bbaa345ce52e3bb283c78b27adc376b0c2a4a90a0152e8b3d225be5477f7"
+modules = ["Spreadsheet::ParseExcel", "Spreadsheet::ParseExcel::Cell", "Spreadsheet::ParseExcel::Format", "Spreadsheet::ParseExcel::OLE", "Spreadsheet::ParseExcel::Text", "Spreadsheet::ParseExcel::Utility", "Spreadsheet::ParseExcel::Workbook", "Spreadsheet::ParseExcel::Worksheet"]
+c_code = false

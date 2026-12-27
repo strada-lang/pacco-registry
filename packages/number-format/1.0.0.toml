@@ -1,0 +1,11 @@
+name = "number-format"
+version = "1.0.0"
+description = "Numbers, money and percentages as written in 700 locales, reading them back, exact rounding, currency digits"
+license = "GPL-2.0"
+keywords = ["number", "format", "locale", "currency", "money", "cldr", "i18n", "percent", "rounding", "parse"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/number-format"
+commit = "e5b7b67b9cf54ac44966bfd3afabaa64fe249764"
+checksum = "sha256:7cfe56da62afaff691ad7249d8fb0757e69f4747ee05043b797ca621321c7d58"
+modules = ["Number::Locale", "Number::Locale::Data"]
+c_code = false

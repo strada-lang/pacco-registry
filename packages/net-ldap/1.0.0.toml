@@ -1,0 +1,11 @@
+name = "net-ldap"
+version = "1.0.0"
+description = "LDAPv3 client after Perl's Net::LDAP: bind, search, add, modify, delete, paging, StartTLS and LDAPS"
+license = "GPL-2.0"
+keywords = ["ldap", "ldaps", "directory", "openldap", "starttls", "auth", "client"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/net-ldap"
+commit = "9a0edc30919b1ef7d0088f713dee8987379d6243"
+checksum = "sha256:dcb2319cc3111cfa0f4f1e3eeff9897e5eb2ea0e1e7cfab4d37764e57011611e"
+modules = ["Net::LDAP", "Net::LDAP::BER", "Net::LDAP::Constant", "Net::LDAP::Control", "Net::LDAP::Control::Paged", "Net::LDAP::Entry", "Net::LDAP::Filter", "Net::LDAP::Message", "Net::LDAP::Util"]
+c_code = false

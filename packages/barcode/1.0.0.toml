@@ -1,0 +1,11 @@
+name = "barcode"
+version = "1.0.0"
+description = "QR codes and Code 128, GS1-128, Code 39, EAN-13 and UPC-A barcodes as SVG, PNG, text and in PDF files"
+license = "GPL-2.0"
+keywords = ["barcode", "qrcode", "qr", "code128", "gs1", "ean13", "upc", "code39", "svg", "png"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/barcode"
+commit = "6dba9f360d380baec08aca9d32fc53b0390e3b0b"
+checksum = "sha256:98d8f0896a542a8ffe8581a3ca7edb92ac5af05d1dedb9f052723ba4608e503c"
+modules = ["Barcode", "Barcode::QR"]
+c_code = false

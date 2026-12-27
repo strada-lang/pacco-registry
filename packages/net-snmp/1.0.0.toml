@@ -1,0 +1,11 @@
+name = "net-snmp"
+version = "1.0.0"
+description = "SNMP client for v1, v2c and v3 with authentication and privacy: get, getnext, getbulk, walk, set, traps; after Perl's Net::SNMP"
+license = "GPL-2.0"
+keywords = ["snmp", "network", "monitoring", "mib", "usm"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/net-snmp"
+commit = "2ccb2db09d5306f7ad25b8a3a64560e07a6e8848"
+checksum = "sha256:8a905faf28ebfb473eb0f56849ddcdc17e9a9cef48a204e99803ed75f856996f"
+modules = ["Net::SNMP", "Net::SNMP::BER", "Net::SNMP::Crypt", "Net::SNMP::USM"]
+c_code = true

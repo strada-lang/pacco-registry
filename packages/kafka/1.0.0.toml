@@ -1,0 +1,11 @@
+name = "kafka"
+version = "1.0.0"
+description = "Client for Apache Kafka: an idempotent producer and a consumer with groups; TLS and SASL logins"
+license = "GPL-2.0"
+keywords = ["kafka", "messaging", "stream", "queue"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/kafka"
+commit = "38b635481403677e673f0ca407735674c80cd853"
+checksum = "sha256:6326ab02b79fae0208f2d8d277927d96052ddee7978ddbfd8402acbedaec06ad"
+modules = ["Kafka::Lite", "Kafka::Lite::Batch", "Kafka::Lite::Consumer", "Kafka::Lite::Producer", "Kafka::Lite::SHA512", "Kafka::Lite::Scram", "Kafka::Lite::Wire"]
+c_code = false

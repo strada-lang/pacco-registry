@@ -1,0 +1,11 @@
+name = "net-amqp"
+version = "1.0.0"
+description = "Client for RabbitMQ (AMQP 0-9-1): publish with confirms, consume, acknowledge, prefetch, heartbeats, TLS"
+license = "GPL-2.0"
+keywords = ["amqp", "rabbitmq", "queue", "messaging"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/net-amqp"
+commit = "108d12630e3d049cc3cb389e03d17de414b1a7f3"
+checksum = "sha256:e96d6c4fefad48bd55f2c5edf0c5bdabd62f0169df76b85710ab9d6ded6d0742"
+modules = ["Net::AMQP::Client", "Net::AMQP::Client::Channel", "Net::AMQP::Client::Link", "Net::AMQP::Client::Message", "Net::AMQP::Client::Wire"]
+c_code = false

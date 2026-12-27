@@ -1,0 +1,11 @@
+name = "www-mechanize"
+version = "1.0.0"
+description = "Walk through web sites from a program: get pages, follow links, fill in and submit forms, keep cookies; after Perl's WWW::Mechanize"
+license = "GPL-2.0"
+keywords = ["http", "web", "forms", "scraping", "browser", "testing"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/www-mechanize"
+commit = "15e86e316874d47bd3f847d1c44544812d298c59"
+checksum = "sha256:544e91ed6be04a4a2591077c4c2422a618f32efcc5ac1aeec38b8feff6bd27c5"
+modules = ["WWW::Mechanize", "WWW::Mechanize::Form", "WWW::Mechanize::Image", "WWW::Mechanize::Input", "WWW::Mechanize::Link", "WWW::Mechanize::Page", "WWW::Mechanize::Request", "WWW::Mechanize::Response"]
+c_code = false

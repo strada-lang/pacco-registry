@@ -1,0 +1,11 @@
+name = "amazon-sqs"
+version = "1.0.0"
+description = "Amazon SQS: queues, sending, receiving, batches, FIFO, workers; also for servers that speak its protocol"
+license = "GPL-2.0"
+keywords = ["amazon", "aws", "sqs", "queue", "messaging"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/amazon-sqs"
+commit = "3827458984b39c88c04641aa932ffddba46eb317"
+checksum = "sha256:20621c1596867bb02317ad8ef708157e0044483e6de12345e5e6f4be4da92a67"
+modules = ["Amazon::SQS", "Amazon::SQS::Message", "Amazon::SQS::Queue"]
+c_code = false

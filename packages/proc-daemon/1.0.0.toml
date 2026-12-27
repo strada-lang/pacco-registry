@@ -1,0 +1,11 @@
+name = "proc-daemon"
+version = "1.0.0"
+description = "Run a program as a background service: detach, pid file with lock, status and stop, log files, give up root; after Perl's Proc::Daemon"
+license = "GPL-2.0"
+keywords = ["daemon", "service", "pidfile", "background", "process", "unix", "log"]
+owners = ["mjflick"]
+repo = "https://github.com/mjflick/proc-daemon"
+commit = "2fc3d45cd97e12172d38fa7c75e110414e06f6f5"
+checksum = "sha256:fa5a26aa0c8011a6e5ed12264422432ef823d37dda65808e92bbb7cb544cea02"
+modules = ["Proc::Daemon"]
+c_code = false

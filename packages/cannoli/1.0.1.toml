@@ -1,0 +1,11 @@
+name = "cannoli"
+version = "1.0.1"
+description = "Preforking web server and framework: HTTP, HTTPS, WebSocket, FastCGI, routing, sessions, templates"
+license = "GPL-2.0"
+keywords = ["web", "server", "http", "framework"]
+owners = ["mjflick"]
+repo = "https://github.com/strada-lang/cannoli"
+commit = "c54e687f633f8d504271f6722c8121b7b4b87c87"
+checksum = "sha256:01e6d9bef58c61d1a51c94d186e698fb8412b12134d83a4ebdcc0c5d638707ce"
+modules = ["Cannoli", "Cannoli::App", "Cannoli::CGI", "Cannoli::Compress", "Cannoli::Config", "Cannoli::Edge", "Cannoli::FastCGI", "Cannoli::Http2", "Cannoli::Http3", "Cannoli::Log", "Cannoli::Mime", "Cannoli::Proxy", "Cannoli::Request", "Cannoli::Response", "Cannoli::Router", "Cannoli::Server", "Cannoli::Session", "Cannoli::Static", "Cannoli::TLS", "Cannoli::Template", "Cannoli::VMApp", "Cannoli::Validation", "Cannoli::WebSocket"]
+c_code = true

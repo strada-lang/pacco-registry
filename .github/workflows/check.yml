@@ -36,6 +36,13 @@ jobs:
           ./configure
           make STRADAC_OPT=-O0
           ./strada tools/pacco.strada -o tools/pacco
+      # Tests may run the strada command. A directory of its own, so that nothing
+      # else in Strada's tree shadows a system program.
+      - name: Put strada on the PATH
+        run: |
+          mkdir -p ~/strada-bin
+          ln -sf ~/strada-lang/strada ~/strada-bin/strada
+          echo "$HOME/strada-bin" >> "$GITHUB_PATH"
       - name: Check the packages
         env:
           BASE: ${{ github.event.pull_request.base.sha }}

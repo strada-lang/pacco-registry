@@ -1,0 +1,11 @@
+name = "strada-ui"
+version = "1.0.1"
+description = "Desktop windows with GTK 4, and 2D/3D games with raylib"
+license = "GPL-2.0"
+keywords = ["gui", "gtk4", "desktop", "raylib", "games"]
+owners = ["mjflick"]
+repo = "https://github.com/strada-lang/strada-ui"
+commit = "8ab7a37b39b00830a6b8fb008dd40c85e811bf77"
+checksum = "sha256:bb0ef6da0619fad71c5620146de50dd8f22747240c7a75f31bd855cae296c6a4"
+modules = ["StradaGUI", "StradaGUI::GTK4", "StradaGUI::Raylib"]
+c_code = true

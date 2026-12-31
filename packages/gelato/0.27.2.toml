@@ -1,0 +1,11 @@
+name = "gelato"
+version = "0.27.2"
+description = "A web framework: requests are dispatched to the functions of a class"
+license = "GPL-2.0"
+keywords = ["web", "framework", "http", "drogo"]
+owners = ["mjflick"]
+repo = "https://github.com/strada-lang/gelato"
+commit = "169242f7b546a427fb076c93a953d17789a62247"
+checksum = "sha256:609b4d8279bb7d28ec44a212712925891a141f5d1d05feb942daa2a5e10a56c3"
+modules = ["Gelato", "Gelato::Console", "Gelato::Cookie", "Gelato::Cookie::Value", "Gelato::Debug", "Gelato::Dispatch", "Gelato::Dispatcher", "Gelato::Dispatcher::Attributes", "Gelato::Guts", "Gelato::Request", "Gelato::RequestResponse", "Gelato::Response", "Gelato::Routes", "Gelato::Server", "Gelato::Server::Cannoli", "Gelato::Server::HTTPServer", "Gelato::Server::Test", "Gelato::Session", "Gelato::Session::Custom", "Gelato::Session::DBI", "Gelato::Session::File", "Gelato::Session::Memory", "Gelato::Static"]
+c_code = false
